@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6v0578/v1
 canonical_location: https://kanripo.org/bkk/KR6v0578/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 般若經講記
   source:
@@ -18,13 +18,13 @@ editions:
 - short: 'Y'
 assets:
   parts:
-  - {seq: 1, filename: KR6v0578_001.yaml, hash: 'sha256:481b05e5172a6be6eb78de56628197f9f8ac8f63f847ac40afd1ab0292454d28'}
-  - {seq: 2, filename: KR6v0578_002.yaml, hash: 'sha256:021308d0c152dba2efe96e312c2a852995b0a97a55a4c4129d3519fd8b11d90c'}
-  - {seq: 3, filename: KR6v0578_003.yaml, hash: 'sha256:7f1885f3bde1de5c0f12146a348593771716db578ebd465021a77cef3c5156cf'}
+  - {seq: 1, filename: KR6v0578_001.yaml, hash: 'sha256:140204417edb1a4cdbcfbb3ad51b887caa21cadb3784d5be615ef10448daa70d'}
+  - {seq: 2, filename: KR6v0578_002.yaml, hash: 'sha256:0c6d9a570bd99f57a4c94c605cbccf46c1885fdb35345d23134ad46cadc4ef67'}
+  - {seq: 3, filename: KR6v0578_003.yaml, hash: 'sha256:666f60c3127badc92524487ffca2dd656710135f98a03730604ae4d384fd8980'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6v0578_001.markers.yaml, hash: 'sha256:4e51cc2fbca4128c7ab7d67ee54f7e9a1a13712f383beef27a996c62447624b4'}
-  - {seq: 2, role: markers, filename: assets/KR6v0578_002.markers.yaml, hash: 'sha256:1fa23af9da364d78ffce9bd59a63a3be2d83a687cc900d0597394570896d5540'}
-  - {seq: 3, role: markers, filename: assets/KR6v0578_003.markers.yaml, hash: 'sha256:49cb8679159cde5ec1058d454eaf36682029ebf93bc857593d4b58afb4e75d1f'}
+  - {seq: 1, role: markers, filename: assets/KR6v0578_001.markers.yaml, hash: 'sha256:671e58f27b4584b3bc30c3b0261de52ce72483562ba241211c4615f6bd6c3d9f'}
+  - {seq: 2, role: markers, filename: assets/KR6v0578_002.markers.yaml, hash: 'sha256:16eb80b958a43956c1a665362e03c4c9ade9c3d5bc0055be8b8b26a3872cd6f3'}
+  - {seq: 3, role: markers, filename: assets/KR6v0578_003.markers.yaml, hash: 'sha256:653172b6dc2c00726f9c07ef50981c3f69fe6b58b88a9302177f8a39d86b37b9'}
 table_of_contents:
 - ref:
     seq: 1
@@ -1296,4 +1296,7 @@ table_of_contents:
   label: 乙二　曲為鈍根說方便
   type: mulu
   level: 1
-hash: sha256:1240c12bc984e74a7a2487b6dc133b54e8b352e16d5cf1552a419c2e1436f480
+hash: sha256:ec6315301fb6e40afd0dd43157717a20d6c4389311c53e2fdeef139939309628
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
