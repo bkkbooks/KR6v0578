@@ -24,8 +24,8 @@ assets:
   - {seq: 3, filename: KR6v0578_003-Y.yaml, hash: 'sha256:7f1885f3bde1de5c0f12146a348593771716db578ebd465021a77cef3c5156cf'}
   markers:
   - {seq: 1, role: markers, filename: assets/KR6v0578_001-Y.markers.yaml, hash: 'sha256:9738eebd3f894ab5e94c3d14f427ad4e28edbad5993fe74ee9cbbf926306fb44'}
-  - {seq: 2, role: markers, filename: assets/KR6v0578_002-Y.markers.yaml, hash: 'sha256:ed4fc6a6af6d4ead52a0adb74a4edd217063f7761e2b9f4ad8ba97bccd272ef3'}
-  - {seq: 3, role: markers, filename: assets/KR6v0578_003-Y.markers.yaml, hash: 'sha256:1107d702d635a8d472b7f78db9a6c7c2302d931a651611ebdbae994e64f4f580'}
+  - {seq: 2, role: markers, filename: assets/KR6v0578_002-Y.markers.yaml, hash: 'sha256:eaa3ddab66102ff89bed25d0d0bb72da5a6656841a6343bb9309a4d5d10b124f'}
+  - {seq: 3, role: markers, filename: assets/KR6v0578_003-Y.markers.yaml, hash: 'sha256:d74343cae917715c5b6769d8983039a751a3a3f3177006996c4bf5f916a1c2b2'}
 table_of_contents:
 - ref:
     seq: 1
@@ -1297,4 +1297,4 @@ table_of_contents:
   label: 乙二　曲為鈍根說方便
   type: mulu
   level: 1
-hash: sha256:a69abc71d3a88a312b6cc7b9421dec232a1963b15768e15fee210fdd88389268
+hash: sha256:d51f2949ddaff77d6d89fa0e5c1dfe0ca3c89fbd768296afdeb4d70caf4c3165

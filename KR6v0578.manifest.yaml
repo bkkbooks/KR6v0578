@@ -23,8 +23,8 @@ assets:
   - {seq: 3, filename: KR6v0578_003.yaml, hash: 'sha256:666f60c3127badc92524487ffca2dd656710135f98a03730604ae4d384fd8980'}
   markers:
   - {seq: 1, role: markers, filename: assets/KR6v0578_001.markers.yaml, hash: 'sha256:671e58f27b4584b3bc30c3b0261de52ce72483562ba241211c4615f6bd6c3d9f'}
-  - {seq: 2, role: markers, filename: assets/KR6v0578_002.markers.yaml, hash: 'sha256:16eb80b958a43956c1a665362e03c4c9ade9c3d5bc0055be8b8b26a3872cd6f3'}
-  - {seq: 3, role: markers, filename: assets/KR6v0578_003.markers.yaml, hash: 'sha256:653172b6dc2c00726f9c07ef50981c3f69fe6b58b88a9302177f8a39d86b37b9'}
+  - {seq: 2, role: markers, filename: assets/KR6v0578_002.markers.yaml, hash: 'sha256:b530ae033cfd004ef54211ed819f6b56b33b672cf4c3f43ef13d5607b0176820'}
+  - {seq: 3, role: markers, filename: assets/KR6v0578_003.markers.yaml, hash: 'sha256:7f3b1b31a567158ea5097e2b119891f344e2815741c40f0ad284d79d33062201'}
 table_of_contents:
 - ref:
     seq: 1
@@ -1296,7 +1296,7 @@ table_of_contents:
   label: 乙二　曲為鈍根說方便
   type: mulu
   level: 1
-hash: sha256:ec6315301fb6e40afd0dd43157717a20d6c4389311c53e2fdeef139939309628
+hash: sha256:a97923603b9af0eaf094d1096ecf65e6ebd1c570d03922415b12b4c81797f71a
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
